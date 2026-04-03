@@ -1,0 +1,110 @@
+/**
+ * Single source for recipe cards + category filters (tags page).
+ * Categories: all | veg | nonveg | starters | desserts
+ */
+window.RECIPE_CATALOG = [
+  {
+    href: 'recipe-biryani.html',
+    title: 'Chicken Biryani',
+    img: 'https://images.unsplash.com/photo-1589302168068-964664d93dc0?auto=format&fit=crop&w=800&q=80',
+    alt: 'Chicken biryani',
+    meta: 'Prep : 35min | Cook : 50min',
+    cats: ['nonveg'],
+  },
+  {
+    href: 'recipe-kadhi.html',
+    title: 'Kadhi Chawal',
+    img: 'https://i.pinimg.com/736x/2e/c9/76/2ec9762b9b2d9ee2fd63c1b0ea655fe5.jpg',
+    alt: 'Kadhi chawal',
+    meta: 'Prep : 15min | Cook : 35min',
+    cats: ['veg'],
+  },
+  {
+    href: 'recipe-cheesecake.html',
+    title: 'Mango Cheesecake',
+    img: './assets/recipes/mango-cheesecake.png',
+    alt: 'Mango cheesecake',
+    meta: 'Prep : 25min | Bake : 50min',
+    cats: ['veg', 'desserts'],
+  },
+  {
+    href: 'recipe-chocolate-churros.html',
+    title: 'Chocolate Churros',
+    img: 'https://i.pinimg.com/736x/be/66/52/be6652dc09467a846894f9b5418977b7.jpg',
+    alt: 'Chocolate churros',
+    meta: 'Prep : 20min | Cook : 25min',
+    cats: ['veg', 'desserts'],
+  },
+  {
+    href: 'recipe-jalebi.html',
+    title: 'Jalebi',
+    img: 'https://i.pinimg.com/736x/d9/43/d3/d943d37eda6fb228a806b420d8336fdb.jpg',
+    alt: 'Jalebi',
+    meta: 'Prep : 20min + rest | Cook : 35min',
+    cats: ['veg', 'desserts'],
+  },
+  {
+    href: 'recipe-rose-rasmalai.html',
+    title: 'Rose Rasmalai',
+    img: 'https://i.pinimg.com/736x/5d/90/5b/5d905b78c5323c437de59f9f75922698.jpg',
+    alt: 'Rose rasmalai',
+    meta: 'Prep : 45min | Cook + chill : 5hrs+',
+    cats: ['veg', 'desserts'],
+  },
+  {
+    href: 'recipe-onion-pakora.html',
+    title: 'Onion Pakora',
+    img: 'https://i.pinimg.com/736x/16/9c/e2/169ce26c756b4e832e7dfc708429cc40.jpg',
+    alt: 'Onion pakora',
+    meta: 'Prep : 15min | Cook : 25min',
+    cats: ['veg', 'starters'],
+  },
+  {
+    href: 'recipe-dal-makhani.html',
+    title: 'Dal Makhani',
+    img: 'https://i.pinimg.com/736x/ef/6e/1b/ef6e1b22f8de024fc8611bc407b6e761.jpg',
+    alt: 'Dal makhani',
+    meta: 'Prep : 15min | Cook : 45min',
+    cats: ['veg'],
+  },
+  {
+    href: 'recipe-kandi-gosht.html',
+    title: 'Kandi Gosht',
+    img: 'https://i.pinimg.com/736x/38/ad/22/38ad22ae43078e1cb86f6e8ab9e1a351.jpg',
+    alt: 'Kandi Gosht',
+    meta: 'Prep : 30min + marinate | Cook : 30min',
+    cats: ['nonveg'],
+  },
+  {
+    href: 'recipe-chicken-lollipop.html',
+    title: 'Chicken Lollipop',
+    img: 'https://i.pinimg.com/736x/30/06/c4/3006c4fb0f75a39a222a745e6769f8e3.jpg',
+    alt: 'Chicken lollipop',
+    meta: 'Prep : 25min | Cook : 20min',
+    cats: ['nonveg', 'starters'],
+  },
+  {
+    href: 'recipe-tandoori-chicken.html',
+    title: 'Tandoori Chicken',
+    img: 'https://i.pinimg.com/736x/0c/d6/0b/0cd60b86ee3961f6651456a241ff1a6b.jpg',
+    alt: 'Tandoori chicken',
+    meta: 'Marinate : 4hrs+ | Cook : 35min',
+    cats: ['nonveg', 'starters'],
+  },
+  {
+    href: 'recipe-honey-chilli-chicken.html',
+    title: 'Honey Chilli Chicken',
+    img: './assets/recipes/honey-chilli-chicken.png',
+    alt: 'Honey chilli chicken',
+    meta: 'Prep : 20min | Cook : 25min',
+    cats: ['nonveg', 'starters'],
+  },
+]
+
+window.RECIPE_CATEGORY_LABELS = {
+  all: 'All',
+  veg: 'Veg',
+  nonveg: 'Non-veg',
+  starters: 'Starters',
+  desserts: 'Desserts',
+}

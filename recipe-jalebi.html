@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jalebi — FlavourEscape</title>
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+    <script src="./js/theme-init.js"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-center">
+        <div class="nav-header">
+          <a href="index.html" class="nav-logo" aria-label="FlavourEscape home">
+            <span class="nav-logo-text"
+              ><span class="nav-logo-text__flavour">Flavour</span><span class="nav-logo-text__escape">Escape</span></span
+            >
+          </a>
+          <button class="nav-btn btn">
+            <i class="fas fa-align-justify"></i>
+          </button>
+        </div>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link"> home </a>
+          <a href="about.html" class="nav-link"> about </a>
+          <a href="tags.html" class="nav-link"> tags </a>
+          <a href="recipes.html" class="nav-link"> recipes </a>
+          <div class="nav-link contact-link">
+            <a href="contact.html" class="btn"> contact </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="page">
+      <div class="recipe-page">
+        <section class="recipe-hero">
+          <img
+            src="https://i.pinimg.com/originals/d9/43/d3/d943d37eda6fb228a806b420d8336fdb.jpg"
+            class="img recipe-hero-img"
+            alt="Jalebi — crisp spirals in sugar syrup"
+          />
+          <article class="recipe-info">
+            <h2>Jalebi</h2>
+            <p>
+              Crisp, juicy spirals of fermented batter fried until golden, then soaked
+              in fragrant sugar syrup—classic festival and street sweets across North India.
+              Plan ahead: the batter needs time to develop flavour.
+            </p>
+            <div class="recipe-icons">
+              <article>
+                <i class="fas fa-clock"></i>
+                <h5>prep + rest</h5>
+                <p>20 min + overnight</p>
+              </article>
+              <article>
+                <i class="far fa-clock"></i>
+                <h5>cook time</h5>
+                <p>35 min.</p>
+              </article>
+              <article>
+                <i class="fas fa-user-friends"></i>
+                <h5>serving</h5>
+                <p>6–8</p>
+              </article>
+            </div>
+            <p class="recipe-tags">
+              Tags :
+              <a href="tag-template.html">jalebi</a>
+              <a href="tag-template.html">desserts</a>
+              <a href="tag-template.html">fried</a>
+              <a href="tag-template.html">festive</a>
+            </p>
+          </article>
+        </section>
+        <section class="recipe-content">
+          <article>
+            <h4>instructions</h4>
+            <div class="single-instruction">
+              <header>
+                <p>step 1</p>
+                <div></div>
+              </header>
+              <p>
+                Whisk maida, cornflour, yogurt, and water to a smooth, thick batter.
+                Add a pinch of turmeric or food colour if you like a deep orange. Cover
+                and rest 8–12 hours in a warm place until slightly sour and airy.
+              </p>
+            </div>
+            <div class="single-instruction">
+              <header>
+                <p>step 2</p>
+                <div></div>
+              </header>
+              <p>
+                Make sugar syrup (1 string consistency) with cardamom and saffron;
+                keep warm. Heat ghee or neutral oil in a flat kadhai.
+              </p>
+            </div>
+            <div class="single-instruction">
+              <header>
+                <p>step 3</p>
+                <div></div>
+              </header>
+              <p>
+                Fill batter in a squeeze bottle or piping bag; pipe spirals into medium-hot
+                oil. Fry until crisp; drain briefly, then dip in warm syrup 20–30 seconds.
+                Serve hot or warm—optionally with rabri.
+              </p>
+            </div>
+          </article>
+          <article class="second-column">
+            <div>
+              <h4>ingredients</h4>
+              <p class="single-ingredient">1 cup maida, 2 tbsp cornflour, ¼ cup yogurt</p>
+              <p class="single-ingredient">Water to make flowing batter; pinch of colour</p>
+              <p class="single-ingredient">Sugar, water, lemon juice, cardamom, saffron</p>
+              <p class="single-ingredient">Ghee or oil for deep frying</p>
+            </div>
+            <div>
+              <h4>tools</h4>
+              <p class="single-tool">Squeeze bottle or piping bag</p>
+              <p class="single-tool">Flat kadhai / wide pan</p>
+              <p class="single-tool">Candy thermometer (optional)</p>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+    <footer class="page-footer">
+      <p class="page-footer__main">
+        &copy; <span id="date"></span>
+        <span class="footer-logo">FlavourEscape</span>
+      </p>
+      <p class="page-footer__credit">
+        Recipes &amp; site by <span class="footer-author"></span>
+      </p>
+    </footer>
+    <script src="./js/app.js"></script>
+  </body>
+</html>

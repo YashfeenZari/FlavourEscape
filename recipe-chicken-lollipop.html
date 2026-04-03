@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Chicken Lollipop — FlavourEscape</title>
+    <link rel="shortcut icon" href="./assets/favicon.ico" type="image/x-icon" />
+    <link rel="stylesheet" href="./css/normalize.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="./css/main.css" />
+    <script src="./js/theme-init.js"></script>
+  </head>
+  <body>
+    <nav class="navbar">
+      <div class="nav-center">
+        <div class="nav-header">
+          <a href="index.html" class="nav-logo" aria-label="FlavourEscape home">
+            <span class="nav-logo-text"
+              ><span class="nav-logo-text__flavour">Flavour</span><span class="nav-logo-text__escape">Escape</span></span
+            >
+          </a>
+          <button class="nav-btn btn">
+            <i class="fas fa-align-justify"></i>
+          </button>
+        </div>
+        <div class="nav-links">
+          <a href="index.html" class="nav-link"> home </a>
+          <a href="about.html" class="nav-link"> about </a>
+          <a href="tags.html" class="nav-link"> tags </a>
+          <a href="recipes.html" class="nav-link"> recipes </a>
+          <div class="nav-link contact-link">
+            <a href="contact.html" class="btn"> contact </a>
+          </div>
+        </div>
+      </div>
+    </nav>
+    <main class="page">
+      <div class="recipe-page">
+        <section class="recipe-hero">
+          <img
+            src="https://i.pinimg.com/originals/30/06/c4/3006c4fb0f75a39a222a745e6769f8e3.jpg"
+            class="img recipe-hero-img"
+            alt="Chicken lollipops"
+          />
+          <article class="recipe-info">
+            <h2>Chicken Lollipop</h2>
+            <p>
+              Indo-Chinese favourite: frenched chicken drumettes marinated in ginger-garlic,
+              soy, and chili, then crisp-fried. Serve with schezwan sauce or mint chutney.
+            </p>
+            <div class="recipe-icons">
+              <article>
+                <i class="fas fa-clock"></i>
+                <h5>prep time</h5>
+                <p>25 min.</p>
+              </article>
+              <article>
+                <i class="far fa-clock"></i>
+                <h5>cook time</h5>
+                <p>20 min.</p>
+              </article>
+              <article>
+                <i class="fas fa-user-friends"></i>
+                <h5>serving</h5>
+                <p>4 servings</p>
+              </article>
+            </div>
+            <p class="recipe-tags">
+              Tags :
+              <a href="tag-template.html">starters</a>
+              <a href="tag-template.html">chicken</a>
+              <a href="tag-template.html">indo-chinese</a>
+              <a href="tag-template.html">fried</a>
+            </p>
+          </article>
+        </section>
+        <section class="recipe-content">
+          <article>
+            <h4>instructions</h4>
+            <div class="single-instruction">
+              <header>
+                <p>step 1</p>
+                <div></div>
+              </header>
+              <p>
+                Push meat down to form a lollipop shape on each drumette; remove thin
+                membrane. Marinate with ginger-garlic paste, soy sauce, chili sauce,
+                pepper, and cornflour slurry for 1–2 hours.
+              </p>
+            </div>
+            <div class="single-instruction">
+              <header>
+                <p>step 2</p>
+                <div></div>
+              </header>
+              <p>
+                Coat lightly in seasoned flour or crumbs if you like extra crunch.
+                Heat oil to medium-high for shallow or deep frying.
+              </p>
+            </div>
+            <div class="single-instruction">
+              <header>
+                <p>step 3</p>
+                <div></div>
+              </header>
+              <p>
+                Fry in batches until golden and cooked through. Drain on paper; toss
+                in chili–garlic sauce for a “dry” version or serve crisp with dips.
+              </p>
+            </div>
+          </article>
+          <article class="second-column">
+            <div>
+              <h4>ingredients</h4>
+              <p class="single-ingredient">12 chicken drumettes (frenched)</p>
+              <p class="single-ingredient">1 tbsp ginger-garlic paste, soy, chili sauce</p>
+              <p class="single-ingredient">Cornflour, black pepper, salt</p>
+              <p class="single-ingredient">Oil for frying; spring onion to garnish</p>
+            </div>
+            <div>
+              <h4>tools</h4>
+              <p class="single-tool">Deep or wide pan for frying</p>
+              <p class="single-tool">Tongs</p>
+              <p class="single-tool">Paper towels</p>
+            </div>
+          </article>
+        </section>
+      </div>
+    </main>
+    <footer class="page-footer">
+      <p class="page-footer__main">
+        &copy; <span id="date"></span>
+        <span class="footer-logo">FlavourEscape</span>
+      </p>
+      <p class="page-footer__credit">
+        Recipes &amp; site by <span class="footer-author"></span>
+      </p>
+    </footer>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
